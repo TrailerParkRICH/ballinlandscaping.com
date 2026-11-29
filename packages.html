@@ -345,15 +345,16 @@ nav a.cur{color:var(--gold-soft);text-decoration:underline;text-underline-offset
 a.svc{text-decoration:none;color:inherit;display:block}
 
       /* Social buttons (menu + footer contact) */
-      a.fb-btn { display: inline-flex; align-items: center; gap: 7px; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-style: italic; text-transform: uppercase; letter-spacing: 0.04em; font-size: 16px; line-height: 1; text-decoration: none; color: var(--gold); border: 2px solid var(--gold); border-radius: 10px; padding: 7px 14px; white-space: nowrap; }
+      a.fb-btn, a.g-btn { display: inline-flex; align-items: center; gap: 7px; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-style: italic; text-transform: uppercase; letter-spacing: 0.04em; font-size: 16px; line-height: 1; text-decoration: none; color: var(--gold); border: 2px solid var(--gold); border-radius: 10px; padding: 7px 14px; white-space: nowrap; }
       a.fb-btn svg { width: 15px; height: 15px; flex: none; }
-      a.fb-btn:hover { background: var(--gold); color: #171200; }
-      .topbar nav a.fb-btn { color: var(--gold); }
-      .topbar nav a.fb-btn:hover { background: var(--gold); color: #171200; }
-      .mobile-nav a.fb-btn { display: inline-flex; margin: 12px 20px; color: var(--gold); }
-      .mobile-nav a.fb-btn:hover { background: var(--gold); color: #171200; }
-      footer a.fb-btn { color: var(--gold); margin-top: 2px; }
-      footer a.fb-btn:hover { background: var(--gold); color: #171200; }
+      a.g-btn .g-glyph { font-size: 15px; font-weight: 900; line-height: 1; flex: none; }
+      a.fb-btn:hover, a.g-btn:hover { background: var(--gold); color: #171200; }
+      .topbar nav a.fb-btn, .topbar nav a.g-btn { color: var(--gold); }
+      .topbar nav a.fb-btn:hover, .topbar nav a.g-btn:hover { background: var(--gold); color: #171200; }
+      .mobile-nav a.fb-btn, .mobile-nav a.g-btn { display: inline-flex; margin: 12px 20px; color: var(--gold); }
+      .mobile-nav a.fb-btn:hover, .mobile-nav a.g-btn:hover { background: var(--gold); color: #171200; }
+      footer a.fb-btn, footer a.g-btn { color: var(--gold); margin-top: 2px; }
+      footer a.fb-btn:hover, footer a.g-btn:hover { background: var(--gold); color: #171200; }
 </style>
   
     <!-- Local business structured data: no street address or unverified claims -->
@@ -389,7 +390,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
             <a href="/packages.html" class="cur" aria-current="page">Packages</a>
             <a href="/work.html">Our Work</a>
             <a href="/#quote">Free Estimate</a>
-            <a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a>
+            <a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a> <a class="g-btn" href="https://share.google/BBSXWutxzvpuWJumd" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Google"><span class="g-glyph" aria-hidden="true">G</span>Google</a>
           </nav>
           <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -407,7 +408,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
         <a href="/packages.html" class="cur" aria-current="page">Packages</a>
         <a href="/work.html">Our Work</a>
         <a href="/#quote">Free Estimate</a>
-        <a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a>
+        <a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a> <a class="g-btn" href="https://share.google/BBSXWutxzvpuWJumd" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Google"><span class="g-glyph" aria-hidden="true">G</span>Google</a>
       </nav>
       <section class="block sparkle-green page-band">
         <div class="wrap">
@@ -531,7 +532,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
             <h3>Contact</h3>
             <p><a href="tel:+15128840413" target="_blank" rel="noopener">512-884-0413</a></p>
             <p><a href="https://www.facebook.com/share/19MgPxwRdc/" target="_blank" rel="noopener">Find us on Facebook</a></p>
-            <p><a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a></p>
+            <p><a class="fb-btn" href="https://www.facebook.com/people/Balling-On-A-Budget-Landscaping/61565638858068/" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>Facebook</a> <a class="g-btn" href="https://share.google/BBSXWutxzvpuWJumd" target="_blank" rel="noopener" aria-label="Ballin' On A Budget Landscaping on Google"><span class="g-glyph" aria-hidden="true">G</span>Google</a></p>
           </div>
           <div class="foot-col">
             <h3>Hours</h3>
