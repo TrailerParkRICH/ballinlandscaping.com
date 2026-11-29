@@ -215,6 +215,7 @@
       .pkg-list li { color: var(--ink-soft); font-size: 15.5px; line-height: 1.35; padding: 4px 0 4px 25px; position: relative; }
       .pkg-list li::before { content: "\2713"; position: absolute; left: 2px; top: 4px; color: var(--grass-bright); font-weight: 700; }
       .pkg-varies { color: var(--ink-dim); font-size: 13.5px; margin-top: 13px; }
+      .pkg-about { color: var(--ink-soft); font-size: 15.5px; line-height: 1.5; margin-top: 11px; }
       .pkg-dual { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 13px; }
       @media (max-width: 560px) { .pkg-dual { grid-template-columns: 1fr; } }
       .pkg-panel { border: 1.5px solid rgba(255, 194, 31, 0.4); border-radius: 10px; padding: 13px 14px; background: rgba(0, 0, 0, 0.25); }
@@ -411,6 +412,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
             <article class="svc pkg" id="pkg-basic">
             <h3>Ballin' Basic Lawn Care</h3>
             <div class="price">Starting at $50 <small>· typical $50–$85 per visit</small></div>
+            <p class="pkg-about">Keep your yard looking clean, neat and maintained without spending your weekends doing the work. Ballin' Basic Lawn Care covers mowing, trimming, edging and blowing off walkways and hard surfaces — whether you need a one-time cut or ongoing lawn maintenance on a weekly or biweekly schedule.</p>
             <ul class="pkg-list">
               <li>Lawn mowing</li>
               <li>String trimming</li>
@@ -425,6 +427,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
             <article class="svc pkg" id="pkg-rescue">
             <h3>Yard Rescue &amp; Cleanup</h3>
             <div class="price">Starting at $250 <small>· typical $250–$900+</small></div>
+            <p class="pkg-about">Is your yard getting out of control? Yard Rescue &amp; Cleanup is designed for neglected, overgrown or messy properties that need a fresh start. From overgrown grass and weeds to leaves, landscape beds and general yard debris, we'll work to get your property cleaned up and looking better.</p>
             <ul class="pkg-list">
               <li>Yard cleanup &amp; mowing when applicable</li>
               <li>Weed removal in accessible landscape beds</li>
@@ -441,6 +444,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
             <article class="svc pkg" id="pkg-curb">
             <h3>Curb Appeal Makeover</h3>
             <div class="price">Starting at $450 <small>· typical $450–$1,500+</small></div>
+            <p class="pkg-about">Your front yard is the first thing people see — this is the package that makes it look sharp. We clean out the beds, pull the weeds, re-edge and reshape the bed lines, and trim the shrubs, then finish with fresh mulch or decorative rock based on your quote. It's made for homeowners who want a noticeable before-and-after without a full landscape rebuild.</p>
             <ul class="pkg-list">
               <li>Landscape bed cleanup</li>
               <li>Weed removal</li>
@@ -457,7 +461,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
           </article>
             <article class="svc pkg" id="pkg-transformation">
             <h3>Outdoor Transformation</h3>
-            <p>Bigger projects, built around your property — depending on the project, this can include:</p>
+            <p class="pkg-about">This is the big-project package: a front-yard or backyard redesign built around your property and your budget. It's for homeowners who want more than a cleanup — new beds, rock and mulch work, plant installation, borders, tree rings, fire pit areas or gravel ground cover, planned out as one project. Depending on the project, this can include:</p>
             <div class="price">Starting at $1,500 <small>· typical $1,500–$6,000+</small></div>
             <ul class="pkg-list">
               <li>Front-yard or backyard redesign</li>
@@ -475,6 +479,7 @@ a.svc{text-decoration:none;color:inherit;display:block}
           </article>
             <article class="svc pkg" id="pkg-lighting">
             <h3>Holiday &amp; Permanent Lighting</h3>
+            <p class="pkg-about">Two ways to light up your house. Seasonal lighting is roofline installation for the holidays, priced from $4 per linear foot based on the agreed scope. Permanent lighting is a one-time install of the lights and track you supply, with our labor priced by the linear foot based on your home's height and whether track is included.</p>
             <div class="pkg-dual">
               <div class="pkg-panel"><div class="pkg-panel-label">Seasonal Lighting</div><div class="pkg-panel-price">From $4 <small>/ linear ft</small></div><p>Roofline installation based on the agreed scope. Removal &amp; storage only if included in the estimate.</p></div>
               <div class="pkg-panel"><div class="pkg-panel-label">Permanent Lighting</div><div class="pkg-panel-price">From $6 <small>/ linear ft labor</small></div><p>Labor only — you supply the lights &amp; track. Labor is priced separately from the cost of lighting products &amp; track.</p></div>
